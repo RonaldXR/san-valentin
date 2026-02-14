@@ -1,0 +1,243 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #ffe6e6; /* Fondo rosa claro para San Valentín */
+    font-family: DM Serif Text, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.cartas-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+}
+
+.carta-wrapper {
+    text-align: center;
+    margin: 20px;
+}
+
+.nombre-carta {
+    color: #333;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    transition: opacity 0.65s ease-in-out; /* Transición para desaparecer/aparecer */
+}
+
+.contenedor {
+    position: relative;
+}
+
+.superior {
+    position: absolute;
+    border-left: 180px solid transparent;
+    border-right: 180px solid transparent;
+    border-bottom: 120px solid transparent;
+    transition: transform .75s;
+    transform-origin: top;
+}
+
+.mensaje {
+    position: absolute;
+    padding: 1.5rem;
+    line-height: 1.5rem;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: 'Brush Script MT', cursive;
+    font-size: 22px;
+    width: 360px;
+    height: 240px;
+    z-index: -1;
+    transition: transform 0.75s ease-in-out;
+}
+
+.mensaje:before {
+    content: "";
+    border-style: dotted;
+    position: absolute;
+    top: 12px;
+    left: 12px; 
+    right: 12px; 
+    bottom: 55px; 
+}
+
+.mensaje p {
+    position: relative;
+    top: -10px;
+    font-size: 1.2rem;
+}
+
+.carta {
+    border-left: 180px solid;
+    border-right: 180px solid;
+    border-top: 120px solid transparent;
+    border-bottom: 120px solid;
+}
+
+.icono-nombre {
+    position: absolute;
+    top: 90px;
+    right: 155px;
+    font-size: 50px;
+    font-weight: bold;
+    color: #f8b229;
+    background-color: rgba(248, 178, 41, 0.2); /* Fondo semi-transparente amarillo */
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: palpitar 0.6s linear infinite;
+}
+
+.psorpresa {
+    margin: 0; /* Reset de márgenes para controlar específicamente */
+    color: #333;
+}
+
+h1.psorpresa {
+    margin-bottom: 0px; /* Quitar espacio después del título (entre h1 y p) */
+}
+
+p.psorpresa {
+    margin-top: 0px; /* Quitar espacio antes del párrafo (entre h1 y p) */
+    margin-bottom: 50px; /* Aumentar espacio después del párrafo (antes de las cartas) */
+}
+
+.botones {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.boton {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #ff6666, #cc5555);
+    background-size: 200% 200%;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.boton:hover {
+    background-position: 100% 100%;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.abrir-superior {
+    transform: rotateX(180deg);
+}
+
+.abrir-mensaje {
+    transform: translateY(-100px);
+}
+
+.icono-rotado {
+    animation: none; 
+}
+
+@keyframes palpitar {
+    0% {
+      transform: scale(1.07);
+    }
+    80% {
+      transform: scale(1.0);
+    }
+    100% {
+      transform: scale(1.08);
+    }
+}
+
+/* Colores específicos para cada carta */
+.haslyd .superior {
+    border-top: 120px solid #ffb3d9; /* Rosa más claro para el triángulo superior */
+}
+
+.haslyd .mensaje {
+    background: #ffe6f0; /* Fondo rosa claro */
+}
+
+.haslyd .carta {
+    border-left: 180px solid #cc6699;
+    border-right: 180px solid #ff99cc;
+    border-bottom: 120px solid #cc6699;
+}
+
+.haslyd .icono-nombre {
+    color: #ff99cc;
+    background-color: rgba(255, 153, 204, 0.2);
+}
+
+.brigitte .superior {
+    border-top: 120px solid #ffcc99; /* Naranja más claro para el triángulo superior */
+}
+
+.brigitte .mensaje {
+    background: #fff5e6; /* Fondo crema naranja */
+}
+
+.brigitte .carta {
+    border-left: 180px solid #cc7a00;
+    border-right: 180px solid #ff9933;
+    border-bottom: 120px solid #cc7a00;
+}
+
+.brigitte .icono-nombre {
+    color: #ff9933;
+    background-color: rgba(255, 153, 51, 0.2);
+}
+
+.alex .superior {
+    border-top: 120px solid #b3d9ff; /* Azul más claro para el triángulo superior */
+}
+
+.alex .mensaje {
+    background: #e6f0ff; /* Fondo azul claro */
+}
+
+.alex .carta {
+    border-left: 180px solid #3366cc;
+    border-right: 180px solid #6699ff;
+    border-bottom: 120px solid #3366cc;
+}
+
+.alex .icono-nombre {
+    color: #6699ff;
+    background-color: rgba(102, 153, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+    .cartas-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .mensaje:before {
+        content: "";
+        border-style: dotted;
+        position: absolute;
+        top: 12px;
+        left: 12px; 
+        right: 12px; 
+        bottom: 45px; 
+    }
+    
+    .mensaje p {
+        position: relative;
+        top: -15px;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/boxicons@2.1.2/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>San Valentín de Amistad</title>
+  </head>
+
+  <body>
+    <h1 class="psorpresa">¡Feliz Día de la Amistad! 💛</h1>
+    <p class="psorpresa">Mis amigos no serán espectadores :v</p>
+
+    <div class="cartas-container">
+      <!-- Carta para Haslyd -->
+      <div class="carta-wrapper">
+        <h3 class="nombre-carta">Para Haslyd</h3>
+        <div class="contenedor haslyd" id="carta-haslyd">
+          <div class="superior"></div>
+          <div class="mensaje">
+            Haslyd, eres la alegría de nuestro grupo. Tu energía y risas hacen cada momento especial. ¡Gracias por iluminar nuestras vidas!  
+<p>Atte. Jonathan</p>
+          </div>
+          <div class="carta">
+            <span class="icono-nombre">H</span>
+          </div>
+        </div>
+        <div class="botones">
+          <button class="boton abrir" data-carta="haslyd">Abrir</button>
+          <button class="boton cerrar" data-carta="haslyd" style="display: none;">Cerrar</button>
+        </div>
+      </div>
+
+      <!-- Carta para Brigitte -->
+      <div class="carta-wrapper">
+        <h3 class="nombre-carta">Para Brigitte</h3>
+        <div class="contenedor brigitte" id="carta-brigitte">
+          <div class="superior"></div>
+          <div class="mensaje">
+            Brigitte, aprecio tu confianza e inteligencia. Eres una persona increible. ¡Qué afortunado soy de tenerte!  
+<p>Atte. Jonathan</p>
+          </div>
+          <div class="carta">
+            <span class="icono-nombre">B</span>
+          </div>
+        </div>
+        <div class="botones">
+          <button class="boton abrir" data-carta="brigitte">Abrir</button>
+          <button class="boton cerrar" data-carta="brigitte" style="display: none;">Cerrar</button>
+        </div>
+      </div>
+
+      <!-- Carta para Alex -->
+      <div class="carta-wrapper">
+        <h3 class="nombre-carta">Para Alex</h3>
+        <div class="contenedor alex" id="carta-alex">
+          <div class="superior"></div>
+          <div class="mensaje">
+            Alex, parcero, eres un amigo chevere que le gusta los desafíos y retos. No te gusta lo fácil, ¡sigue así!  
+<p>Atte. Jonathan</p>
+          </div>
+          <div class="carta">
+            <span class="icono-nombre">A</span>
+          </div>
+        </div>
+        <div class="botones">
+          <button class="boton abrir" data-carta="alex">Abrir</button>
+          <button class="boton cerrar" data-carta="alex" style="display: none;">Cerrar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🎵 Aquí va tu audio -->
+    <audio id="musicaFondo">
+      <source src="musica/cancion.mp3" type="audio/mpeg">
+      Tu navegador no soporta audio HTML5.
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
